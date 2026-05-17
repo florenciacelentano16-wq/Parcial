@@ -1,0 +1,90 @@
+/* Estilos generales de la pagina */
+body {
+    background-color: #cccccc;
+    font-family: Arial, sans-serif;
+}
+
+/* El recuadro blanco que simula la hoja */
+.hoja {
+    background-color: #ffffff;
+    width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+/* Cabecera */
+.linea-amarilla {
+    background-color: #ffff00; /* Amarillo basico */
+    height: 5px;
+    margin: 10px 0;
+}
+
+.titulo-grande {
+    font-size: 50px;
+    text-align: center;
+    margin: 5px 0;
+}
+
+.sub-colegio {
+    text-align: center;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Columnas con float comun y corriente */
+.columna-izq {
+    background-color: #0000ff; /* Azul basico */
+    color: white;
+    width: 250px;
+    float: left;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.columna-der {
+    width: 410px;
+    float: right;
+}
+
+/* Imagen */
+.foto {
+    width: 100%;
+}
+
+/* Tabla de contenidos */
+.tabla-indice {
+    width: 100%;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* Par de arreglos para el texto */
+.texto-negrita {
+    font-weight: bold;
+}
+
+/* Link en boton amarillo */
+.link-boton {
+    text-align: right;
+    margin-top: 15px;
+}
+
+.link-boton a {
+    background-color: #ffff00; /* Amarillo basico */
+    color: black;
+    padding: 5px;
+    text-decoration: none;
+}
+
+/* Para que el pie de pagina quede abajo de las columnas */
+.limpiar {
+    clear: both;
+}
+
+.pie {
+    margin-top: 20px;
+    border-top: 1px solid #000;
+    padding-top: 5px;
+    font-size: 12px;
+}
